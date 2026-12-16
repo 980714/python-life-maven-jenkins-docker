@@ -66,7 +66,7 @@
     WELCOME TO PYTHONLIFE DEVSECOPS!
   </marquee>
   <h1>Welcome to <span style="color: #ff5733;">PYTHONLIFE-DEVOPS</span></h1>
-  <a href="#" onclick="toggleCourseDetails()">Click Here To Display Pythonlife Training Coruses</a>
+  <a href="#" onclick="toggleCourseDetails()">Click Here To Display Pythonlife Training Courses</a>
   <div class="course-details" id="courseDetails" style="display: none;">
     <h2>Course Details:</h2>
     <table>
